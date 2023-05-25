@@ -1,0 +1,3 @@
+Welcome to the construction-management-systems- wiki!
+**Project Title**:-Construction Management System Project 
+**Description**:- Construction Management System is a web application to manage all day-to-day operations related to events for an organization. There are mainly **3 modules on this website Admin, Engineer, and Supervisor.** On this website admin can register the members and assign a role to member. **Technologies**:-HTML, CSS, Bootstrap, Java Script, PHP, MySQLDatabase
